@@ -1,0 +1,549 @@
+{
+  "casos": 30,
+  "flash": {
+    "accuracy": 0.8,
+    "errores": [
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "cheap",
+        "tarea": "escribir un test para el modulo de senales que cubra drain, "
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "cheap",
+        "tarea": "corregir el typo de la linea 42 y, si el linter se queja de "
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "cheap",
+        "tarea": "actualizar la version del paquete en pyproject.toml, el badg"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "cheap",
+        "tarea": "anadir docstrings a todos los metodos publicos de orchestrat"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "ATOMIC",
+        "ok": false,
+        "confianza": 0.75,
+        "decidido_por": "cheap",
+        "tarea": "arreglar el login"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "ATOMIC",
+        "ok": false,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "el release necesita: bump de version, changelog, tag y publi"
+      }
+    ],
+    "confianza_errores": 0.6,
+    "confianza_aciertos": 0.7729166666666667,
+    "tokens_in": 4524
+  },
+  "cascada": {
+    "accuracy": 0.9,
+    "escalaciones": 13,
+    "tokens_cheap_in": 4524,
+    "tokens_caro_in": 2305,
+    "detalles": [
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "escribir un test para el modulo de senales que cubra drain, "
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "corregir el typo de la linea 42 y, si el linter se queja de "
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive",
+        "tarea": "actualizar la version del paquete en pyproject.toml, el badg"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "anadir docstrings a todos los metodos publicos de orchestrat"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "depurar el test que falla: leer el traceback, aislar la line"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "migrar el fichero config.yaml a config.toml (es un solo fich"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "reescribir el docstring del modulo bus.py para que refleje l"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "limpiar las importaciones no usadas de todo el arbol src/ (u"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "bajar el umbral de cobertura de 97 a 95 en la configuracion "
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "escribir el ADR de la decision del runner con killpg (un doc"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.75,
+        "decidido_por": "cheap",
+        "tarea": "internacionalizar la aplicacion"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "hacer la API auditable"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "dar soporte multi-tenant"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "instrumentar el servicio con observabilidad"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "ATOMIC",
+        "ok": false,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "arreglar el login"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "poner en produccion el modulo de pagos"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "hacer que el proyecto pase de Python a Rust"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "cumplir el GDPR de la base de usuarios"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "montar el entorno de staging completo"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "documentar el API para consumidores externos"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "el ticket pide tres cosas independientes: (1) arreglar el bo"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "una sola cosa: arreglar el boton de guardado (que al arregla"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "hay que migrar los 14 endpoints REST a GraphQL"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.75,
+        "decidido_por": "cheap",
+        "tarea": "hay que migrar el endpoint /users a GraphQL (solo ese)"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "el cliente reporta que hay que soportar CSV y tambien JSON e"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "DIVIDE",
+        "ok": false,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "anadir soporte de CSV a la importacion existente"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive",
+        "tarea": "el release necesita: bump de version, changelog, tag y publi"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap",
+        "tarea": "bump de version del paquete"
+      },
+      {
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "expensive",
+        "tarea": "la tarea engloba setup de base de datos, seeding de datos in"
+      },
+      {
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap",
+        "tarea": "escribir la migracion que borra la tabla antigua"
+      }
+    ]
+  },
+  "detalles_flash": [
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "DIVIDE",
+      "ok": false,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "escribir un test para el modulo de senales que cubra drain, "
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "DIVIDE",
+      "ok": false,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "corregir el typo de la linea 42 y, si el linter se queja de "
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "DIVIDE",
+      "ok": false,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "actualizar la version del paquete en pyproject.toml, el badg"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "DIVIDE",
+      "ok": false,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "anadir docstrings a todos los metodos publicos de orchestrat"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.88,
+      "decidido_por": "cheap",
+      "tarea": "depurar el test que falla: leer el traceback, aislar la line"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "migrar el fichero config.yaml a config.toml (es un solo fich"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "reescribir el docstring del modulo bus.py para que refleje l"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "limpiar las importaciones no usadas de todo el arbol src/ (u"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "bajar el umbral de cobertura de 97 a 95 en la configuracion "
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "escribir el ADR de la decision del runner con killpg (un doc"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.8,
+      "decidido_por": "cheap",
+      "tarea": "internacionalizar la aplicacion"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "hacer la API auditable"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.8,
+      "decidido_por": "cheap",
+      "tarea": "dar soporte multi-tenant"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "instrumentar el servicio con observabilidad"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "ATOMIC",
+      "ok": false,
+      "confianza": 0.75,
+      "decidido_por": "cheap",
+      "tarea": "arreglar el login"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "poner en produccion el modulo de pagos"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.85,
+      "decidido_por": "cheap",
+      "tarea": "hacer que el proyecto pase de Python a Rust"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.75,
+      "decidido_por": "cheap",
+      "tarea": "cumplir el GDPR de la base de usuarios"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "montar el entorno de staging completo"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "documentar el API para consumidores externos"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.92,
+      "decidido_por": "cheap",
+      "tarea": "el ticket pide tres cosas independientes: (1) arreglar el bo"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.95,
+      "decidido_por": "cheap",
+      "tarea": "una sola cosa: arreglar el boton de guardado (que al arregla"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "hay que migrar los 14 endpoints REST a GraphQL"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.85,
+      "decidido_por": "cheap",
+      "tarea": "hay que migrar el endpoint /users a GraphQL (solo ese)"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.85,
+      "decidido_por": "cheap",
+      "tarea": "el cliente reporta que hay que soportar CSV y tambien JSON e"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.85,
+      "decidido_por": "cheap",
+      "tarea": "anadir soporte de CSV a la importacion existente"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "ATOMIC",
+      "ok": false,
+      "confianza": 0.85,
+      "decidido_por": "cheap",
+      "tarea": "el release necesita: bump de version, changelog, tag y publi"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.9,
+      "decidido_por": "cheap",
+      "tarea": "bump de version del paquete"
+    },
+    {
+      "esperado": "DIVIDE",
+      "obtenido": "DIVIDE",
+      "ok": true,
+      "confianza": 0.5,
+      "decidido_por": "cheap",
+      "tarea": "la tarea engloba setup de base de datos, seeding de datos in"
+    },
+    {
+      "esperado": "ATOMIC",
+      "obtenido": "ATOMIC",
+      "ok": true,
+      "confianza": 0.9,
+      "decidido_por": "cheap",
+      "tarea": "escribir la migracion que borra la tabla antigua"
+    }
+  ]
+}

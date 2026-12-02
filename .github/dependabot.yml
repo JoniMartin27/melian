@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Melian has zero runtime dependencies (pure stdlib); the only thing to
+  # watch is the GitHub Actions used by CI.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies

@@ -1,0 +1,40 @@
+name: Mark stale issues and pull requests
+
+# Triage hygiene for a solo maintainer: items waiting on the reporter
+# (questions, feature requests) that go quiet are marked and eventually
+# closed. Confirmed bugs and security reports are never auto-closed.
+
+on:
+  schedule:
+    - cron: "30 3 * * *"  # daily, 03:30 UTC
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 30
+          days-before-close: 14
+          stale-issue-message: >
+            This issue has been inactive for 30 days. If it is still
+            relevant, please comment with an update — otherwise it will
+            be closed in 14 days.
+          close-issue-message: >
+            Closing due to inactivity. Feel free to reopen with fresh
+            information if the problem persists.
+          stale-pr-message: >
+            This pull request has been inactive for 30 days. If you are
+            still working on it, comment or push an update — otherwise
+            it will be closed in 14 days (you can always reopen).
+          close-pr-message: >
+            Closing due to inactivity. The linked issue stays open;
+            the work can be picked up again anytime.
+          exempt-issue-labels: "security,confirmed,blocked,pinned,good first issue"
+          exempt-pr-labels: "security,confirmed,blocked,pinned"
+          exempt-draft-pr: true
+          operations-per-run: 100

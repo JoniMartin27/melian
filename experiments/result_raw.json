@@ -1,0 +1,1007 @@
+{
+  "A_glm53": {
+    "accuracy": 1.0,
+    "latencia_mediana_s": 3.2049970626831055,
+    "detalles": [
+      {
+        "tarea": "construir un microservicio de usuarios con auth, C",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar un pipeline de CI con lint, tests, bui",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "diseñar e implementar el sistema de feature flags ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir autenticación OAuth2 con gestión de sesione",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir el dashboard de administración con CRUD ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el sistema de notificaciones multi-can",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.9,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "crear la suite de tests E2E completa del módulo de",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar la capa de caché con invalidación y mé",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir sistema de rate limiting con cuotas por ten",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar importación y exportación de datos en ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir el buscador con indexación y autocomplet",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.92,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el pipeline de datos con validación y ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.75,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir paginación, filtrado y ordenación a todos l",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el sistema de audit log con retención ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir la CLI con comandos de login, run y repo",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar multi-tenancia con aislamiento de dato",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.9,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir observabilidad: métricas, traces y alertas ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el módulo de facturación con planes e ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir el sistema de plantillas de email con va",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "migrar la API de REST a GraphQL con resolvers y es",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "corregir el typo en la línea 42 de utils.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "renombrar la variable 'tmp' a 'resultado' en parse",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "actualizar la versión de requests a 2.32 en requir",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.99,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "arreglar el test test_signals.py que falla por un ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir docstrings al módulo bestof.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.9,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "cambiar el color del botón en styles.css",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "actualizar el año del copyright en LICENSE",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "quitar el import no usado de night.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir type hint al método drain()",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "cambiar el timeout por defecto de 600 a 300 segund",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "corregir el enlace roto del README",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "subir la versión del paquete de 0.3.1 a 0.3.2",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "escapar el carácter especial en la regex del valid",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "traducir el mensaje de error de login al inglés",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "actualizar la URL de la documentación en el header",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "arreglar el off-by-one en el slice de history_for(",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.97,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir la entrada 'pricing' al glosario de docs",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "cambiar el orden de los middleware en el pipeline ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "incrementar el límite del rate limiter de 10 a 20",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "formatear el fichero signals.py con el formatter d",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "expensive"
+      }
+    ],
+    "tokens": {
+      "in": 6940,
+      "out": 6305,
+      "calls": 40
+    }
+  },
+  "B_flash": {
+    "accuracy": 1.0,
+    "latencia_mediana_s": 3.5876424312591553,
+    "detalles": [
+      {
+        "tarea": "construir un microservicio de usuarios con auth, C",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar un pipeline de CI con lint, tests, bui",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "diseñar e implementar el sistema de feature flags ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir autenticación OAuth2 con gestión de sesione",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "construir el dashboard de administración con CRUD ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar el sistema de notificaciones multi-can",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "crear la suite de tests E2E completa del módulo de",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar la capa de caché con invalidación y mé",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir sistema de rate limiting con cuotas por ten",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar importación y exportación de datos en ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "construir el buscador con indexación y autocomplet",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar el pipeline de datos con validación y ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir paginación, filtrado y ordenación a todos l",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar el sistema de audit log con retención ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "construir la CLI con comandos de login, run y repo",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar multi-tenancia con aislamiento de dato",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.75,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir observabilidad: métricas, traces y alertas ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar el módulo de facturación con planes e ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "construir el sistema de plantillas de email con va",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "migrar la API de REST a GraphQL con resolvers y es",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "corregir el typo en la línea 42 de utils.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.97,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "renombrar la variable 'tmp' a 'resultado' en parse",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar la versión de requests a 2.32 en requir",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "arreglar el test test_signals.py que falla por un ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir docstrings al módulo bestof.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.9,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el color del botón en styles.css",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar el año del copyright en LICENSE",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "quitar el import no usado de night.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir type hint al método drain()",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el timeout por defecto de 600 a 300 segund",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "corregir el enlace roto del README",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "subir la versión del paquete de 0.3.1 a 0.3.2",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "escapar el carácter especial en la regex del valid",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.97,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "traducir el mensaje de error de login al inglés",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar la URL de la documentación en el header",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "arreglar el off-by-one en el slice de history_for(",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir la entrada 'pricing' al glosario de docs",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el orden de los middleware en el pipeline ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "incrementar el límite del rate limiter de 10 a 20",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "formatear el fichero signals.py con el formatter d",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      }
+    ],
+    "tokens": {
+      "in": 5820,
+      "out": 5687,
+      "calls": 40
+    }
+  },
+  "C_cascada": {
+    "accuracy": 1.0,
+    "latencia_mediana_s": 4.041897296905518,
+    "detalles": [
+      {
+        "tarea": "construir un microservicio de usuarios con auth, C",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar un pipeline de CI con lint, tests, bui",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.8,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "diseñar e implementar el sistema de feature flags ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir autenticación OAuth2 con gestión de sesione",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir el dashboard de administración con CRUD ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.8,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "implementar el sistema de notificaciones multi-can",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.9,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "crear la suite de tests E2E completa del módulo de",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar la capa de caché con invalidación y mé",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir sistema de rate limiting con cuotas por ten",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar importación y exportación de datos en ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir el buscador con indexación y autocomplet",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.92,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el pipeline de datos con validación y ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.75,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "añadir paginación, filtrado y ordenación a todos l",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el sistema de audit log con retención ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "construir la CLI con comandos de login, run y repo",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar multi-tenancia con aislamiento de dato",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.85,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir observabilidad: métricas, traces y alertas ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "implementar el módulo de facturación con planes e ",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.8,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "construir el sistema de plantillas de email con va",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "migrar la API de REST a GraphQL con resolvers y es",
+        "esperado": "DIVIDE",
+        "obtenido": "DIVIDE",
+        "ok": true,
+        "confianza": 0.5,
+        "decidido_por": "expensive"
+      },
+      {
+        "tarea": "corregir el typo en la línea 42 de utils.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "renombrar la variable 'tmp' a 'resultado' en parse",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar la versión de requests a 2.32 en requir",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "arreglar el test test_signals.py que falla por un ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir docstrings al módulo bestof.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el color del botón en styles.css",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar el año del copyright en LICENSE",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "quitar el import no usado de night.py",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir type hint al método drain()",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el timeout por defecto de 600 a 300 segund",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "corregir el enlace roto del README",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "subir la versión del paquete de 0.3.1 a 0.3.2",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "escapar el carácter especial en la regex del valid",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "traducir el mensaje de error de login al inglés",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "actualizar la URL de la documentación en el header",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.98,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "arreglar el off-by-one en el slice de history_for(",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "añadir la entrada 'pricing' al glosario de docs",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "cambiar el orden de los middleware en el pipeline ",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "incrementar el límite del rate limiter de 10 a 20",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.95,
+        "decidido_por": "cheap"
+      },
+      {
+        "tarea": "formatear el fichero signals.py con el formatter d",
+        "esperado": "ATOMIC",
+        "obtenido": "ATOMIC",
+        "ok": true,
+        "confianza": 0.97,
+        "decidido_por": "cheap"
+      }
+    ],
+    "tokens": {
+      "cheap": {
+        "in": 5820,
+        "out": 5811,
+        "calls": 40
+      },
+      "expensive": {
+        "in": 2790,
+        "out": 3160,
+        "calls": 16
+      }
+    },
+    "escalations": 16
+  },
+  "calibracion_flash": {
+    "confianza_media_aciertos": 0.7515,
+    "confianza_media_errores": null
+  }
+}

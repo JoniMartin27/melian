@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a new capability or change in behavior
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Features start from the problem, not the solution. Describe what
+        you cannot do today; implementation ideas are welcome as context,
+        but the problem is what gets triaged.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What can't you do today, or what forces a workaround?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: If you have ideas about how it could work, describe them here
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+    validations:
+      required: false
