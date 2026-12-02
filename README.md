@@ -111,7 +111,7 @@ result = agent.run(AgentTask(prompt="fix the failing test",
 |---|---|---|
 | OpenCode | **SUPPORTED** | Real E2E canary: edited a file in a sandbox via a custom model endpoint |
 | Codex | **SUPPORTED** | Real E2E canary: created a file via the responses API |
-| Claude Code | **SUPPORTED** | Real E2E canary via [AnthropicShim](docs/how-to/claude-via-openai-endpoints.md) — no Anthropic credentials needed |
+| Claude Code | **SUPPORTED** | [Use it with Claude Code](docs/how-to/use-with-claude-code.md) — both directions; real E2E canary via [AnthropicShim](docs/how-to/claude-via-openai-endpoints.md) |
 | Copilot CLI | UNVERIFIED | Syntax verified against official docs; canary requires interactive login |
 
 **Judgments** (`IDecisionProvider`) — typed decisions (choose / bool) with probabilities for the harness's own micro-decisions (planner, drift, retry), with a measured [confidence cascade](experiments/RESULT.md): cheap judge first, expensive model takes over only when confidence is low — validated empirically, not assumed.
