@@ -11,13 +11,40 @@ network or external binaries, they run in CI.
 import os
 import signal
 import subprocess
+import sys
 import time
 from pathlib import Path
 
 from melian.adapters.agents.opencode import _subprocess_runner
 
+# the interpreter running the tests ("python3" does not exist on Windows)
+PY = sys.executable
+
 
 def _vivo(pid: int) -> bool:
+    if os.name == "nt":
+        # os.kill(pid, 0) on Windows is TerminateProcess(pid, 0): it would
+        # KILL the process and make every "no orphans" assert pass vacuously
+        import ctypes
+        from ctypes import wintypes
+        k32 = ctypes.WinDLL("kernel32", use_last_error=True)
+        k32.OpenProcess.restype = wintypes.HANDLE
+        k32.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL,
+                                    wintypes.DWORD)
+        k32.GetExitCodeProcess.argtypes = (wintypes.HANDLE,
+                                           ctypes.POINTER(wintypes.DWORD))
+        k32.CloseHandle.argtypes = (wintypes.HANDLE,)
+        PROCESS_QUERY_LIMITED_INFORMATION, STILL_ACTIVE = 0x1000, 259
+        h = k32.OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, False, pid)
+        if not h:
+            return False
+        try:
+            code = wintypes.DWORD()
+            if not k32.GetExitCodeProcess(h, ctypes.byref(code)):
+                return False
+            return code.value == STILL_ACTIVE
+        finally:
+            k32.CloseHandle(h)
     try:
         os.kill(pid, 0)
         return True
@@ -43,7 +70,7 @@ class TestTreeKill:
         script = _script_colgado(tmp_path / "colgado.py", pidfile)
 
         out, code = _subprocess_runner(
-            ["python3", str(script)], timeout_s=1.5)
+            [PY, str(script)], timeout_s=1.5)
 
         assert code == 124
         assert "TIMEOUT" in out
@@ -64,7 +91,7 @@ class TestTreeKill:
 
     def test_the_normal_process_ends_with_its_exit_code(self):
         out, code = _subprocess_runner(
-            ["python3", "-c", "print('hola'); raise SystemExit(3)"],
+            [PY, "-c", "print('hola'); raise SystemExit(3)"],
             timeout_s=10)
         assert code == 3
         assert "hola" in out
@@ -77,7 +104,7 @@ class TestTreeKill:
 
     def test_stdout_and_stderr_are_collected(self):
         out, code = _subprocess_runner(
-            ["python3", "-c",
+            [PY, "-c",
              "import sys; print('out'); print('err', file=sys.stderr)"],
             timeout_s=10)
         assert code == 0
@@ -98,7 +125,7 @@ class TestSweepOnNormalExit:
             f"open(r'{pidfile}', 'w').write(str(hijo.pid))\n"
             "# el 'agente' sale limpio, dejando el hijo vivo\n")
         out, code = _subprocess_runner(
-            ["python3", str(script)], timeout_s=10)
+            [PY, str(script)], timeout_s=10)
         assert code == 0   # salio BIEN
         for _ in range(50):
             if pidfile.exists():
@@ -127,7 +154,7 @@ class TestClosedStdin:
             "print('leido:', repr(extra))\n")
         t0 = time.time()
         out, code = _subprocess_runner(
-            ["python3", str(script)], timeout_s=10)
+            [PY, str(script)], timeout_s=10)
         assert code == 0
         assert time.time() - t0 < 5          # no se colgo
         assert "leido: ''" in out            # EOF: cadena vacia

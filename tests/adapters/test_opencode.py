@@ -132,12 +132,14 @@ class TestSeguridad:
         it starts the agent in its own group for the tree kill
        ."""
         import inspect
-        from melian.adapters.agents.opencode import _subprocess_runner
-        fuente = inspect.getsource(_subprocess_runner)
+        from melian.adapters.agents import runner as runner_mod
+        # whole module: the runner dispatches to per-platform helpers
+        fuente = inspect.getsource(runner_mod)
         assert "shell=True" not in fuente
         assert "subprocess.Popen(" in fuente
-        assert "start_new_session=True" in fuente
-        assert "killpg" in fuente
+        assert "start_new_session=True" in fuente          # POSIX
+        assert "killpg" in fuente                          # POSIX
+        assert "TerminateJobObject" in fuente              # Windows
 
     def test_enormous_output_does_not_break_the_result(self):
         """The agent's output can be huge: it is capped so the

@@ -104,7 +104,8 @@ class TestCLI:
              "--contract", "C-CLI",
              "--action", "saludar",
              "--bus", str(bus_file),
-             "--", "echo", "hola desde la accion"],
+             # portable: `echo` is a shell builtin on Windows, not a binary
+             "--", _sys.executable, "-c", "print('hola desde la accion')"],
             cwd=repo_root,
             capture_output=True, text=True, timeout=60,
         )
