@@ -106,7 +106,12 @@ class TestSymlinks:
         import os
         wt = init_worktree(tmp_path / "wt")
         # the user has a relative symlink
-        os.symlink("base.txt", wt / "enlace.txt")
+        try:
+            os.symlink("base.txt", wt / "enlace.txt")
+        except OSError as e:
+            # Windows without Developer Mode / admin cannot create symlinks
+            import pytest
+            pytest.skip(f"symlinks not available on this system: {e}")
         cp = ShadowCheckpointer(worktree=wt)
         c1 = cp.checkpoint(label="con-symlink")
         # the agent breaks the link (points it elsewhere)
