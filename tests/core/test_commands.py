@@ -105,6 +105,44 @@ class TestMatcher:
         m2.allow("git", "status")
         assert too_permissive(m2) is False
 
+    def test_default_is_deny(self):
+        """Fail-closed by construction: a matcher with no rules
+        lets nothing through."""
+        assert not CommandMatcher().allowed("rm -rf /")
+        assert not CommandMatcher().allowed("pytest")
+
+    @pytest.mark.parametrize("evasion", [
+        "pytest $(rm -rf x)",        # command substitution
+        "pytest `whoami`",           # backticks
+        "pytest <(rm -rf x)",        # process substitution
+        "pytest & rm -rf x",         # background + new command
+        "pytest\nrm -rf x",          # newline is a separator
+        "pytest\r\nrm -rf x",
+        "pytest > ~/.bashrc",        # write outside the grant
+        "pytest < /etc/passwd",      # read outside the grant
+    ])
+    def test_allowed_program_cannot_smuggle_another(self, evasion):
+        """An allowed program must not carry a hidden one: the
+        parser flags the construct and default deny rejects it."""
+        m = CommandMatcher(default_allow=False)
+        m.allow("pytest")
+        assert m.allowed("pytest tests/ -q")
+        assert not m.allowed(evasion), evasion
+
+    def test_substitution_cannot_hide_a_denied_program(self):
+        """default_allow + deny rm: rm inside $( ) is still denied."""
+        m = CommandMatcher(default_allow=True)
+        m.deny("rm")
+        assert not m.allowed("echo $(rm -rf /)")
+        assert not m.allowed("echo `rm -rf /`")
+        assert m.allowed("echo hola")
+
+    def test_newline_and_background_expose_the_second_program(self):
+        c = parse_command("pytest & rm -rf x")
+        assert "rm" in c.pipe_programs
+        c = parse_command("pytest\nrm -rf x")
+        assert "rm" in c.pipe_programs
+
     def test_harness_real_case(self):
         """allowed_commands=('pytest',) from the contract: pytest passes,
         git push does NOT (structural, not string-prefix)."""

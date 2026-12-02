@@ -11,6 +11,13 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
   and resolution of npm `.cmd` shims (`claude`, `codex`, `opencode`)
 - Test suite portability on Windows; CI now also runs on `windows-latest`
 
+### Security
+- `CommandMatcher` now denies by default (`default_allow=False`), matching the
+  fail-closed non-negotiable. **Breaking** for callers relying on the old default.
+- Command substitution (`$( )`, backticks, `<( )`, `>( )`), the background `&`,
+  newlines and `<`/`>` redirections can no longer smuggle an extra program or file
+  access past an allowed one (e.g. `pytest $(rm -rf x)` was allowed with only `pytest`).
+
 ## [0.1.0] - 2026-12-02
 
 First public-ready release.

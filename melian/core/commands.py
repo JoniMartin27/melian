@@ -29,8 +29,12 @@ class ParsedCommand:
     args: tuple = ()
     #: programs that appear after a pipe or list operator
     pipe_programs: tuple = ()
-    #: ; | && || $( ) ` is present (expansion/chaining)
+    #: ; | & && || newline $( ) ` <( >( is present (expansion/chaining)
     has_shell_operators: bool = False
+    #: $( ) ` <( >( — runs a program the parser cannot see
+    has_substitution: bool = False
+    #: < or > — reads or writes files outside the grant
+    has_redirection: bool = False
 
     @property
     def subcommand(self) -> str:
@@ -42,16 +46,26 @@ class ParsedCommand:
 
 
 #: operators that break the command's unity
-_OPS = (";", "|", "&&", "||", "$(", "`")
+_OPS = (";", "|", "&", "\n", "\r", "$(", "`", "<(", ">(")
+#: constructs that execute a program hidden inside an argument
+_SUBSTITUTIONS = ("$(", "`", "<(", ">(")
+#: file redirections
+_REDIRECTIONS = ("<", ">")
 
 
 def parse_command(texto: str) -> ParsedCommand:
     """Parses a shell command into structure (stdlib: shlex + split)."""
     texto = texto.strip()
     has_ops = any(op in texto for op in _OPS)
-    # split on operators to discover ALL programs
+    has_subst = any(op in texto for op in _SUBSTITUTIONS)
+    has_redir = any(op in texto for op in _REDIRECTIONS)
+    # a newline is a command separator, exactly like ';'
+    texto = texto.replace("\r\n", ";").replace("\n", ";") \
+                 .replace("\r", ";")
+    # split on operators to discover ALL programs ('&&' before the
+    # lone background '&', which also starts a new command)
     segmentos = [texto]
-    for op in (";", "&&", "||"):
+    for op in (";", "&&", "||", "&"):
         siguiente = []
         for seg in segmentos:
             siguiente.extend(seg.split(op))
@@ -88,7 +102,9 @@ def parse_command(texto: str) -> ParsedCommand:
                     pipes.append(prog)
     return ParsedCommand(program=program, args=args,
                          pipe_programs=tuple(pipes),
-                         has_shell_operators=has_ops)
+                         has_shell_operators=has_ops,
+                         has_substitution=has_subst,
+                         has_redirection=has_redir)
 
 
 class CommandMatcher:
@@ -101,7 +117,7 @@ class CommandMatcher:
     program, the rule with subargs is more specific.
     """
 
-    def __init__(self, default_allow: bool = True):
+    def __init__(self, default_allow: bool = False):
         self._allow: list = []   # (program, sub) tuples
         self._deny: list = []
         self._default_allow = default_allow
@@ -143,6 +159,15 @@ class CommandMatcher:
             parsed = parse_command(texto)
         except Exception:   # noqa: BLE001 — unparsable: nothing passes
             return self._default_allow and False
+        # a substitution runs a program the structure cannot see:
+        # under default deny it never passes, and with deny rules
+        # we cannot prove the hidden program is not denied
+        if parsed.has_substitution and \
+                (not self._default_allow or self._deny):
+            return False
+        # a redirection reads/writes files no grant covers
+        if parsed.has_redirection and not self._default_allow:
+            return False
         # a specific deny always wins
         for prog, sub in self._deny:
             if sub and prog == parsed.program and \
