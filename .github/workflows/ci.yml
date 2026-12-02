@@ -8,9 +8,11 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
+      fail-fast: false
       matrix:
+        os: [ubuntu-latest, windows-latest]
         python-version: ["3.10", "3.11", "3.12"]
 
     steps:
@@ -30,6 +32,7 @@ jobs:
         run: python -m pytest tests/ -q --cov=melian --cov-report=term-missing
 
       - name: Content policy check
+        if: runner.os == 'Linux'   # bash heredoc; the check is OS-independent
         run: |
           python3 - << 'PYEOF'
           import base64, glob, sys
